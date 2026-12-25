@@ -1,0 +1,374 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "subjects": "Subjects",
+    "solved": "Solved problems",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close menu",
+    "skip": "Skip to content",
+    "main": "Main navigation"
+  },
+  "common": {
+    "bookShort": "Schedule a session",
+    "seeSubjects": "See subjects",
+    "backToTop": "Back to top",
+    "openWhatsapp": "Open WhatsApp",
+    "chatOnWhatsapp": "Chat on WhatsApp",
+    "math": "Mathematics",
+    "physics": "Physics",
+    "cs": "Computer Science",
+    "book": "Schedule a session"
+  },
+  "theme": {
+    "toLight": "Switch to light mode",
+    "toDark": "Switch to dark mode"
+  },
+  "lang": {
+    "label": "Change language"
+  },
+  "home": {
+    "subjectsEyebrow": "What I teach",
+    "subjectsTitle": "Three subjects, taught as one way of thinking",
+    "subjectsIntro": "Math gives you the language. Physics shows what it can do. Algorithms make it run.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "From first message to exam day",
+    "steps": [
+      {
+        "title": "Send a message",
+        "text": "Tell me the subject, level and what feels hard. WhatsApp is quickest."
+      },
+      {
+        "title": "First session",
+        "text": "We find the gaps together and agree on goals."
+      },
+      {
+        "title": "Weekly lessons",
+        "text": "Clear, step-by-step lessons at your pace, with notes after each one."
+      },
+      {
+        "title": "Progress check",
+        "text": "Every month we look at what improved and adjust the plan."
+      },
+      {
+        "title": "Exam run-up",
+        "text": "Past papers, timing practice and calm confidence before the big day."
+      }
+    ],
+    "prev": "Previous",
+    "next": "Next",
+    "faqTitle": "Good to know",
+    "faqMore": "All questions",
+    "ctaTitle": "Ready to make it click?",
+    "ctaText": "Tell me the subject and the level, and we will find a time that fits your week."
+  },
+  "about": {
+    "title": "Hi, I'm {{name}}",
+    "photoAlt": "Photo of {{name}}",
+    "educationTitle": "Education & training",
+    "approachTitle": "Learning approach",
+    "demoTitle": "This is how I explain things",
+    "demoText": "Instead of memorizing T = 2π√(L/g), you change the length and watch what happens. The formula comes after the feeling."
+  },
+  "pendulum": {
+    "length": "String length",
+    "period": "Period",
+    "hint": "Longer string → slower swing. The mass doesn't matter at all!",
+    "pause": "Pause",
+    "play": "Play"
+  },
+  "subjects": {
+    "title": "What we can work on together",
+    "intro": "Pick a topic below, or bring whatever your class is covering this week.",
+    "levelsTitle": "Levels",
+    "formatsTitle": "Formats",
+    "demoTitle": "One equation, many waves",
+    "demoText": "y = A · sin(2πf·x). Move the sliders and see what each letter does."
+  },
+  "wave": {
+    "amplitude": "Amplitude A",
+    "frequency": "Frequency f"
+  },
+  "offer": {
+    "label": "Special offer, for a limited time",
+    "perMonth": "per month",
+    "reserve": "Reserve your seat"
+  },
+  "pricing": {
+    "title": "Simple, transparent rates",
+    "intro": "One price per hour. For several sessions, we agree on a price together.",
+    "policiesTitle": "Policies",
+    "cancellationTitle": "Cancellation",
+    "paymentTitle": "Payment methods",
+    "severalTitle": "Need several sessions?",
+    "severalText": "The price can change with the number of sessions you need. Tell me the subject, the level and your goal, and I will suggest a plan and a price.",
+    "severalName": "several sessions",
+    "severalAsk": "Ask for a price"
+  },
+  "contact": {
+    "title": "Let's find a time",
+    "intro": "The fastest way to book is WhatsApp. Build your message below and send it in one tap.",
+    "builderTitle": "Write your message",
+    "yourName": "Your name",
+    "yourNamePlaceholder": "Optional",
+    "subject": "Subjects",
+    "subjectHint": "(choose one or more)",
+    "level": "Level",
+    "format": "Format",
+    "any": "Not sure yet",
+    "note": "Anything else?",
+    "notePlaceholder": "e.g. I have an exam on the 20th",
+    "preview": "Preview",
+    "infoTitle": "Other ways to reach me",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "phone": "Phone",
+    "area": "Area",
+    "hours": "Hours",
+    "localTime": "In {{city}} it is {{time}} now",
+    "faqTitle": "Frequently asked questions"
+  },
+  "whatsapp": {
+    "default": "Hi {{tutor}}! I found your website and I'd like to schedule a session. When are you available?",
+    "builder": "Hi {{tutor}}! {{intro}}I'm interested in {{subject}} lessons{{details}}. Can we schedule a session?",
+    "introName": "My name is {{name}}. ",
+    "plan": "Hi {{tutor}}! I'm interested in {{plan}}. Can we schedule a session?",
+    "offer": "Hi {{tutor}}! I'd like to reserve my seat for the special offer: {{name}}, {{price}} per month. Is there still a place?",
+    "anything": "private"
+  },
+  "footer": {
+    "explore": "Explore",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "This page has no solution… yet",
+    "text": "We looked everywhere, even in the imaginary numbers.",
+    "home": "Back to home"
+  },
+  "seo": {
+    "home": "Private Math, Physics & Computer Science Tutoring",
+    "about": "About me",
+    "subjects": "Subjects",
+    "pricing": "Pricing & policies",
+    "contact": "Contact & booking",
+    "notFound": "Page not found",
+    "solved": "Solved problems"
+  },
+  "throw": {
+    "title": "You are the clock.",
+    "intro": "Scroll and time moves. Drag the angle and the whole answer changes.",
+    "problem": "A ball leaves the ground at 20 m/s, {{angle}}° up. How far does it land?",
+    "angle": "Launch angle",
+    "time": "Time",
+    "height": "Height",
+    "distance": "Distance",
+    "done": "It lands {{r}} m away. Try {{twin}}°: same distance.",
+    "best": "45° is the farthest throw of all."
+  },
+  "lab": {
+    "title": "Eight topics. Eight live experiments.",
+    "more": "What we cover",
+    "pause": "Pause",
+    "play": "Play",
+    "hints": {
+      "algebra-calculus": "Move across the curve: the slope is the derivative.",
+      "geometry-trigonometry": "Move around the circle: its height draws the sine wave.",
+      "statistics-probability": "Move the funnel. Chance always builds the same bell.",
+      "classical-mechanics": "Press to drop it again. The path never repeats.",
+      "electromagnetism": "Your pointer is a charge. The field bends to it.",
+      "thermodynamics": "Move up to heat the gas, down to cool it.",
+      "network-basics": "Point at a router to unplug it. The packets find another way.",
+      "algorithms": "Same list, two methods. Press to shuffle and race them again."
+    }
+  },
+  "swarm": {
+    "hint": "Every dot is falling toward the button."
+  },
+  "solved": {
+    "title": "Solved problems",
+    "soon": "Coming soon",
+    "text": "Worked solutions to download and keep, with every step written out. The first sheets are being written now.",
+    "try": "Three to try while you wait. Work it out, then check.",
+    "reveal": "Show the answer",
+    "pdf": "PDF coming soon",
+    "askTitle": "Stuck on one right now?",
+    "askText": "Send it to me. It could be on one of the first sheets.",
+    "ask": "Send a problem",
+    "askMessage": "Hi {{tutor}}! Here is a problem I would like to see solved step by step: "
+  },
+  "models": {
+    "label": "Turn the model"
+  },
+  "account": {
+    "mine": "My account",
+    "desk": "Dashboard",
+    "hello": "Hello, {{name}}"
+  },
+  "auth": {
+    "login": "Log in",
+    "signup": "Create account",
+    "logout": "Log out",
+    "loginTitle": "Welcome back",
+    "signupTitle": "Create your account",
+    "loginText": "Log in to request a time or check your sessions.",
+    "signupText": "Request a time online and see all your sessions in one place.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone (WhatsApp)",
+    "password": "Password",
+    "wait": "One moment…",
+    "haveAccount": "Already have an account?",
+    "noAccount": "New here?",
+    "forgot": "Forgot your password?",
+    "forgotLink": "Ask on WhatsApp",
+    "forgotMessage": "Hi {{tutor}}! I can't log in to my account on your website. Can you help?"
+  },
+  "booking": {
+    "requestTitle": "Request a session",
+    "requestText": "Lessons run {{hours}}, {{city}} time.",
+    "date": "Date",
+    "time": "Time",
+    "duration": "Length",
+    "minutes": "{{n}} minutes",
+    "send": "Send request",
+    "sent": "Request sent. You will see the answer here.",
+    "listTitle": "Your sessions",
+    "empty": "Nothing yet. Request a session and it will appear here.",
+    "withdraw": "Withdraw",
+    "lesson": "Private lesson",
+    "online": "Request a time online"
+  },
+  "status": {
+    "pending": "Waiting for an answer",
+    "confirmed": "Confirmed",
+    "declined": "Declined",
+    "cancelled": "Cancelled"
+  },
+  "desk": {
+    "calendar": "Calendar",
+    "requests": "Requests",
+    "students": "Students",
+    "add": "Add a session",
+    "today": "Today",
+    "prevWeek": "Previous week",
+    "nextWeek": "Next week",
+    "addAt": "Add a session, {{day}} {{time}}",
+    "requestTitle": "Request from the website",
+    "sessionTitle": "Session",
+    "close": "Close",
+    "account": "Student account",
+    "noAccount": "No account (from WhatsApp)",
+    "student": "Student name",
+    "memo": "Private note (only you see it)",
+    "accept": "Accept",
+    "decline": "Decline",
+    "changeTime": "Change details",
+    "save": "Save changes",
+    "addToCalendar": "Add to calendar",
+    "cancelSession": "Cancel session",
+    "noRequests": "No open requests. When a student asks for a time on the website, it appears here for you to accept.",
+    "noStudents": "No accounts yet. Students who sign up on the website appear here.",
+    "search": "Search by name, email or phone",
+    "noMatch": "No student matches.",
+    "joined": "Joined",
+    "sessions": "Sessions",
+    "overview": "Overview",
+    "reviews": "Reviews",
+    "next": "Next session",
+    "nothingNext": "No sessions ahead. Add one, or accept a request.",
+    "open": "Open",
+    "waiting": "Waiting for you",
+    "waitingRequests": "session requests",
+    "waitingReviews": "new reviews",
+    "weeksTitle": "Sessions per week",
+    "thisWeek": "This week",
+    "hours": "Teaching hours",
+    "accounts": "Student accounts, in total",
+    "todayTitle": "Today's sessions",
+    "freeToday": "Nothing planned for today."
+  },
+  "errors": {
+    "required": "Please fill this in.",
+    "invalid": "Please check this.",
+    "email_invalid": "This email address looks wrong.",
+    "email_taken": "This email already has an account. Log in instead.",
+    "phone_invalid": "Enter a phone number, for example +961 70 123 456.",
+    "password_short": "Use at least 8 characters.",
+    "credentials": "Wrong email or password.",
+    "in_past": "This time has already passed.",
+    "slot_taken": "There is already a session at this time. Pick another.",
+    "too_many_pending": "You already have 5 open requests. Wait for an answer first.",
+    "offline": "The server is not answering. Try again in a minute.",
+    "slow_down": "Too many attempts. Wait a minute and try again.",
+    "unknown": "Something went wrong. Please try again.",
+    "retry": "Try again",
+    "review_short": "Write at least one sentence.",
+    "reset_invalid": "This link has expired or was already used."
+  },
+  "reviews": {
+    "title": "Reviews from students",
+    "none": "No reviews yet. If you have taken lessons with Teacher Mariam, yours can be the first.",
+    "write": "Write a review",
+    "outOf": "{{n}} out of 5",
+    "rating": "Your rating",
+    "name": "Name to show",
+    "detail": "Class or subject (optional)",
+    "detailPlaceholder": "Grade 11, Physics",
+    "text": "Review",
+    "mine": "Your review",
+    "mineText": "Tell other students how the lessons went. Your first name is enough. Teacher Mariam reads it before it appears on the website.",
+    "send": "Send review",
+    "update": "Update review",
+    "state": {
+      "pending": "Thank you. Waiting for approval.",
+      "published": "Your review is on the website.",
+      "hidden": "Your review is not shown on the website."
+    },
+    "badge": {
+      "pending": "Waiting for you",
+      "published": "On the website",
+      "hidden": "Hidden"
+    },
+    "publish": "Publish",
+    "hide": "Hide",
+    "delete": "Delete",
+    "confirmDelete": "Delete this review for good?",
+    "addTitle": "Add a review by hand",
+    "addText": "For a real message you received, for example on WhatsApp. Ask the student before you publish it.",
+    "fromAccount": "written on the website",
+    "byHand": "added by you",
+    "deskEmpty": "No reviews yet. Students can write one from their account page, and it waits here until you publish it.",
+    "sample": "test review, not on the live site"
+  },
+  "reset": {
+    "forgotTitle": "Forgot your password?",
+    "forgotText": "Ask {{tutor}} on WhatsApp. You will get a link to choose a new one. It works for one hour.",
+    "back": "Back to log in",
+    "title": "Choose a new password",
+    "text": "Use at least 8 characters. You will be logged out on other devices.",
+    "newPassword": "New password",
+    "save": "Save and log in",
+    "again": "Get a new link",
+    "makeLink": "Reset link",
+    "copy": "Copy the link",
+    "copied": "Copied. Send it to this student only. It works for one hour.",
+    "copyHint": "Copy it and send it to this student only. It works for one hour."
+  },
+  "whish": {
+    "button": "Pay with Whish",
+    "when": "Pay after we have agreed on the session and the price on WhatsApp.",
+    "title": "Pay with Whish",
+    "copied": "The number is copied. Send the money in the Whish app:",
+    "notCopied": "Send the money in the Whish app to this number:",
+    "copy": "Copy the number",
+    "done": "Copied",
+    "step1": "Open Whish and choose to send money.",
+    "step2": "Paste the number and enter the price we agreed on.",
+    "step3": "Tell me on WhatsApp once it is sent.",
+    "open": "Open Whish",
+    "tell": "Tell Teacher Mariam",
+    "message": "Hi {{tutor}}! I just sent the payment for my session with Whish."
+  }
+}

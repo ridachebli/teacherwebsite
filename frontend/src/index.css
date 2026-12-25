@@ -1,0 +1,361 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Pine board, chalk paper, brass. Colours are taken from the materials of a
+ * classroom: slate green, plaster, wood, clay.
+ * "--x" is a quiet field, "--x-ink" is text on it, "--pop-x" is for lines and marks.
+ */
+:root {
+  --bg: #f5f6f2;
+  --surface: #ffffff;
+  --surface-2: #ebeee7;
+  --ink: #15241f;
+  --muted: #52615a;
+  --line: #d2d9d0;
+
+  --lavender: #dfe8e1;
+  --lavender-ink: #1f5a49;
+  --mint: #e7ece4;
+  --mint-ink: #1f5a49;
+  --sky: #dfe6e8;
+  --sky-ink: #2c4d5e;
+  --blush: #eee2da;
+  --blush-ink: #7d3a26;
+  --butter: #efe9d8;
+  --butter-ink: #6b5118;
+  --coral: #e4d5c8;
+
+  --pop-coral: #a94f33;
+  --pop-butter: #b98d34;
+  --pop-mint: #3b7a64;
+  --pop-sky: #4b7389;
+
+  --board: #12302a;
+  --good: #1f6b4f;
+  --bad: #a33a2a;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0c1412;
+  --surface: #14201c;
+  --surface-2: #1b2a25;
+  --ink: #e9eee7;
+  --muted: #a5b3aa;
+  --line: #2c3c35;
+
+  --lavender: #1c3029;
+  --lavender-ink: #a9d3c1;
+  --mint: #15231e;
+  --mint-ink: #a9d3c1;
+  --sky: #17252b;
+  --sky-ink: #a9c8d6;
+  --blush: #2b1f1a;
+  --blush-ink: #e3b09c;
+  --butter: #262214;
+  --butter-ink: #e2c787;
+  --coral: #35261e;
+
+  --pop-coral: #d5795a;
+  --pop-butter: #d6ad5a;
+  --pop-mint: #6bb396;
+  --pop-sky: #82aec4;
+
+  --board: #0f2821;
+  --good: #7cc4a5;
+  --bad: #ea9583;
+  color-scheme: dark;
+}
+
+/* The board is dark in both themes, so everything on it uses these. */
+.on-board {
+  --bg: #12302a;
+  --surface: #1a3d35;
+  --surface-2: #224a40;
+  --ink: #f2f3ea;
+  --muted: #b3c5ba;
+  --line: #35594e;
+  --lavender: #204a40;
+  --lavender-ink: #cfe3d8;
+  --mint: #1d443b;
+  --mint-ink: #cfe3d8;
+  --sky: #1f4349;
+  --sky-ink: #c5dbe3;
+  --blush: #4a3329;
+  --blush-ink: #f0c6b4;
+  --butter: #3e3b22;
+  --butter-ink: #ecd59d;
+  --pop-coral: #e08d6d;
+  --pop-butter: #dcb768;
+  --pop-mint: #86c6ab;
+  --pop-sky: #98c0d2;
+  color: var(--ink);
+  background-color: var(--board);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-lavender: var(--lavender);
+  --color-lavender-ink: var(--lavender-ink);
+  --color-mint: var(--mint);
+  --color-mint-ink: var(--mint-ink);
+  --color-sky: var(--sky);
+  --color-sky-ink: var(--sky-ink);
+  --color-blush: var(--blush);
+  --color-blush-ink: var(--blush-ink);
+  --color-butter: var(--butter);
+  --color-butter-ink: var(--butter-ink);
+  --color-coral: var(--coral);
+  --color-pop-coral: var(--pop-coral);
+  --color-pop-butter: var(--pop-butter);
+  --color-pop-mint: var(--pop-mint);
+  --color-pop-sky: var(--pop-sky);
+  --color-board: var(--board);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-display: var(--display);
+}
+
+@theme {
+  --font-sans: 'Hanken Grotesk Variable', 'Segoe UI', system-ui, sans-serif;
+  --ease-settle: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --ease-drop: cubic-bezier(0.16, 1, 0.3, 1);
+}
+/* Headings are set in STIX, the typeface mathematics is printed in */
+:root {
+  --display: 'STIX Two Text Variable', Georgia, serif;
+}
+html[lang='ar'] {
+  --font-sans: 'IBM Plex Sans Arabic', 'Segoe UI', system-ui, sans-serif;
+  --display: 'Noto Naskh Arabic Variable', 'STIX Two Text Variable', serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-medium text-balance;
+    letter-spacing: -0.02em;
+    line-height: 1.06;
+  }
+  h3 {
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  html[lang='ar'] :is(h1, h2, h3) {
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+  p {
+    @apply text-pretty;
+  }
+  button,
+  summary,
+  select {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--pop-butter);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: #b98d34;
+    color: #10201b;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+  }
+  .display-hero {
+    font-size: clamp(2.6rem, 5.9vw, 6rem);
+    line-height: 1.02;
+  }
+  .display-page {
+    font-size: clamp(2.5rem, 5.2vw, 5rem);
+    line-height: 1.04;
+  }
+  .display-section {
+    font-size: clamp(2rem, 3.6vw, 3.25rem);
+  }
+  html[lang='ar'] :is(.display-hero, .display-page) {
+    line-height: 1.4;
+  }
+  html[lang='ar'] .display-hero {
+    font-size: clamp(2.4rem, 5vw, 5rem);
+  }
+
+  .key {
+    @apply inline-flex items-center justify-center gap-2.5 rounded-lg border border-ink/25 text-center font-medium;
+    transition:
+      background-color 0.2s,
+      border-color 0.2s,
+      transform 0.2s var(--ease-settle);
+  }
+  @media (hover: hover) {
+    .key:hover {
+      border-color: var(--ink);
+    }
+  }
+  .key:active {
+    transform: scale(0.98);
+  }
+  .key:disabled {
+    opacity: 0.45;
+    pointer-events: none;
+  }
+  .field {
+    @apply w-full rounded-lg border border-line bg-surface px-3.5 py-2.5 text-ink placeholder:text-muted;
+  }
+  .field:hover {
+    border-color: var(--muted);
+  }
+  .field[aria-invalid='true'] {
+    border-color: var(--bad);
+  }
+
+  .slab {
+    @apply rounded-xl border border-line bg-surface;
+  }
+
+  .range {
+    @apply h-1 w-full cursor-pointer appearance-none rounded-full;
+    background: color-mix(in srgb, var(--ink) 25%, transparent);
+  }
+  .range::-webkit-slider-thumb {
+    @apply size-6 appearance-none rounded-full border-2;
+    border-color: var(--board);
+    background: var(--pop-butter);
+    transition: transform 0.2s var(--ease-drop);
+  }
+  .range:active::-webkit-slider-thumb {
+    transform: scale(1.1);
+  }
+  .range::-moz-range-thumb {
+    @apply size-5 rounded-full border-2;
+    border-color: var(--board);
+    background: var(--pop-butter);
+  }
+
+  details > summary {
+    list-style: none;
+  }
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+  details[open] .faq-icon {
+    transform: rotate(135deg);
+  }
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 0.4s var(--ease-settle),
+      content-visibility 0.4s allow-discrete;
+  }
+  details[open]::details-content {
+    block-size: auto;
+  }
+  :root {
+    interpolate-size: allow-keywords;
+  }
+}
+
+/* ---------- Headline words rise in one after another ---------- */
+@keyframes word-drop {
+  from {
+    transform: translateY(0.45em);
+    opacity: 0;
+  }
+}
+.word {
+  display: inline-block;
+}
+.word > span {
+  display: inline-block;
+  transform-origin: 0 100%;
+  animation: word-drop 0.75s var(--ease-drop) backwards;
+  animation-delay: calc(var(--n) * 70ms + 80ms);
+}
+
+@keyframes figure-in {
+  from {
+    transform: scale(0.97);
+    opacity: 0;
+  }
+}
+.figure-in {
+  animation: figure-in 0.6s var(--ease-settle);
+}
+
+/* ---------- Page change: a hole opens from where you clicked ---------- */
+@property --hole {
+  syntax: '<length-percentage>';
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes open-hole {
+  to {
+    --hole: 150vmax;
+  }
+}
+.route-wipe {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background: var(--board);
+  mask: radial-gradient(circle at var(--cx, 50%) var(--cy, 50%), transparent var(--hole), #000 calc(var(--hole) + 1px));
+  animation: open-hole 0.7s cubic-bezier(0.7, 0, 0.2, 1) forwards;
+}
+
+/* Theme change spreads from the button */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+@keyframes theme-spread {
+  from {
+    clip-path: circle(0 at var(--tx, 50%) var(--ty, 0));
+  }
+  to {
+    clip-path: circle(150vmax at var(--tx, 50%) var(--ty, 0));
+  }
+}
+::view-transition-new(root) {
+  animation: theme-spread 0.7s cubic-bezier(0.6, 0, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .route-wipe {
+    display: none;
+  }
+}

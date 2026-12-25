@@ -1,0 +1,374 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "subjects": "Matières",
+    "solved": "Exercices corrigés",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Fermer le menu",
+    "skip": "Aller au contenu",
+    "main": "Navigation principale"
+  },
+  "common": {
+    "bookShort": "Planifier une séance",
+    "seeSubjects": "Voir les matières",
+    "backToTop": "Retour en haut",
+    "openWhatsapp": "Ouvrir WhatsApp",
+    "chatOnWhatsapp": "Discuter sur WhatsApp",
+    "math": "Mathématiques",
+    "physics": "Physique",
+    "cs": "Informatique",
+    "book": "Planifier une séance"
+  },
+  "theme": {
+    "toLight": "Passer en mode clair",
+    "toDark": "Passer en mode sombre"
+  },
+  "lang": {
+    "label": "Changer de langue"
+  },
+  "home": {
+    "subjectsEyebrow": "Ce que j'enseigne",
+    "subjectsTitle": "Trois matières, une seule façon de penser",
+    "subjectsIntro": "Les maths donnent le langage. La physique montre ce qu'il peut faire. Les algorithmes le font tourner.",
+    "stepsEyebrow": "Comment ça marche",
+    "stepsTitle": "Du premier message au jour de l'examen",
+    "steps": [
+      {
+        "title": "Envoyez un message",
+        "text": "Indiquez la matière, le niveau et ce qui vous bloque. WhatsApp est le plus rapide."
+      },
+      {
+        "title": "Première séance",
+        "text": "On repère les lacunes ensemble et on fixe des objectifs."
+      },
+      {
+        "title": "Cours hebdomadaires",
+        "text": "Des cours clairs, pas à pas, à votre rythme, avec des notes après chaque séance."
+      },
+      {
+        "title": "Point d'étape",
+        "text": "Chaque mois, on regarde les progrès et on ajuste le plan."
+      },
+      {
+        "title": "Préparation aux examens",
+        "text": "Annales, gestion du temps et confiance avant le grand jour."
+      }
+    ],
+    "prev": "Précédent",
+    "next": "Suivant",
+    "faqTitle": "Bon à savoir",
+    "faqMore": "Toutes les questions",
+    "ctaTitle": "Prêt à tout comprendre ?",
+    "ctaText": "Indiquez la matière et le niveau, et nous trouverons un créneau qui vous convient."
+  },
+  "about": {
+    "title": "Bonjour, je suis {{name}}",
+    "photoAlt": "Photo de {{name}}",
+    "educationTitle": "Formation",
+    "approachTitle": "Ma méthode",
+    "demoTitle": "Voilà comment j'explique",
+    "demoText": "Au lieu d'apprendre T = 2π√(L/g) par cœur, vous changez la longueur et vous observez. La formule vient après l'intuition."
+  },
+  "pendulum": {
+    "length": "Longueur du fil",
+    "period": "Période",
+    "hint": "Fil plus long → oscillation plus lente. La masse ne compte pas du tout !",
+    "pause": "Pause",
+    "play": "Lecture"
+  },
+  "subjects": {
+    "title": "Ce qu'on peut travailler ensemble",
+    "intro": "Choisissez un thème ci-dessous, ou apportez ce que vous voyez en classe cette semaine.",
+    "levelsTitle": "Niveaux",
+    "formatsTitle": "Formats",
+    "demoTitle": "Une équation, mille ondes",
+    "demoText": "y = A · sin(2πf·x). Déplacez les curseurs et voyez le rôle de chaque lettre."
+  },
+  "wave": {
+    "amplitude": "Amplitude A",
+    "frequency": "Fréquence f"
+  },
+  "offer": {
+    "label": "Offre spéciale, pour une durée limitée",
+    "perMonth": "par mois",
+    "reserve": "Réservez votre place"
+  },
+  "pricing": {
+    "title": "Des tarifs simples et transparents",
+    "intro": "Un prix par heure. Pour plusieurs séances, nous convenons d'un tarif ensemble.",
+    "policiesTitle": "Conditions",
+    "cancellationTitle": "Annulation",
+    "paymentTitle": "Moyens de paiement",
+    "severalTitle": "Besoin de plusieurs séances ?",
+    "severalText": "Le prix peut varier selon le nombre de séances. Indiquez-moi la matière, le niveau et votre objectif, et je vous proposerai un programme et un tarif.",
+    "severalName": "plusieurs séances",
+    "severalAsk": "Demander un tarif"
+  },
+  "contact": {
+    "title": "Trouvons un créneau",
+    "intro": "Le plus rapide pour réserver, c'est WhatsApp. Composez votre message ci-dessous et envoyez-le en un clic.",
+    "builderTitle": "Votre message",
+    "yourName": "Votre nom",
+    "yourNamePlaceholder": "Facultatif",
+    "subject": "Matières",
+    "subjectHint": "(une ou plusieurs)",
+    "level": "Niveau",
+    "format": "Format",
+    "any": "Je ne sais pas encore",
+    "note": "Autre chose ?",
+    "notePlaceholder": "ex. : j'ai un examen le 20",
+    "preview": "Aperçu",
+    "infoTitle": "Autres moyens de me joindre",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "area": "Zone",
+    "hours": "Horaires",
+    "localTime": "À {{city}}, il est {{time}}",
+    "faqTitle": "Questions fréquentes"
+  },
+  "whatsapp": {
+    "default": "Bonjour {{tutor}} ! J'ai trouvé votre site et j'aimerais planifier une séance. Quand êtes-vous disponible ?",
+    "builder": "Bonjour {{tutor}} ! {{intro}}Je suis intéressé(e) par des cours de {{subject}}{{details}}. Pouvons-nous planifier une séance ?",
+    "introName": "Je m'appelle {{name}}. ",
+    "plan": "Bonjour {{tutor}} ! Je suis intéressé(e) par : {{plan}}. Pouvons-nous planifier une séance ?",
+    "offer": "Bonjour {{tutor}} ! J'aimerais réserver ma place pour l'offre spéciale : {{name}}, {{price}} par mois. Reste-t-il une place ?",
+    "anything": "soutien"
+  },
+  "footer": {
+    "explore": "Explorer",
+    "rights": "Tous droits réservés."
+  },
+  "notFound": {
+    "title": "Cette page n'a pas de solution… pour l'instant",
+    "text": "On a cherché partout, même dans les nombres imaginaires.",
+    "home": "Retour à l'accueil"
+  },
+  "seo": {
+    "home": "Cours particuliers de maths, physique et informatique",
+    "about": "À propos",
+    "subjects": "Matières",
+    "pricing": "Tarifs et conditions",
+    "contact": "Contact et réservation",
+    "notFound": "Page introuvable",
+    "solved": "Exercices corrigés"
+  },
+  "throw": {
+    "title": "L'horloge, c'est vous.",
+    "intro": "Faites défiler et le temps avance. Changez l'angle et toute la réponse change.",
+    "problem": "Une balle part du sol à 20 m/s, à {{angle}}°. À quelle distance retombe-t-elle ?",
+    "angle": "Angle de tir",
+    "time": "Temps",
+    "height": "Hauteur",
+    "distance": "Distance",
+    "done": "Elle retombe à {{r}} m. Essayez {{twin}}° : même distance.",
+    "best": "45° donne le lancer le plus long."
+  },
+  "lab": {
+    "title": "Huit thèmes. Huit expériences en direct.",
+    "more": "Au programme",
+    "pause": "Pause",
+    "play": "Lecture",
+    "hints": {
+      "algebra-calculus": "Parcourez la courbe : la pente, c'est la dérivée.",
+      "geometry-trigonometry": "Tournez autour du cercle : sa hauteur trace la sinusoïde.",
+      "statistics-probability": "Déplacez l'entonnoir. Le hasard dessine toujours la même cloche.",
+      "classical-mechanics": "Appuyez pour le relâcher. Le tracé ne se répète jamais.",
+      "electromagnetism": "Votre pointeur est une charge. Le champ se courbe vers lui.",
+      "thermodynamics": "Montez pour chauffer le gaz, descendez pour le refroidir.",
+      "network-basics": "Pointez un routeur pour le débrancher. Les paquets trouvent un autre chemin.",
+      "algorithms": "Même liste, deux méthodes. Appuyez pour mélanger et relancer la course."
+    }
+  },
+  "swarm": {
+    "hint": "Chaque point tombe vers le bouton."
+  },
+  "solved": {
+    "title": "Exercices corrigés",
+    "soon": "Bientôt disponible",
+    "text": "Des corrigés à télécharger et à garder, avec chaque étape rédigée. Les premières fiches sont en cours d'écriture.",
+    "try": "Trois exercices pour patienter. Cherchez, puis vérifiez.",
+    "reveal": "Voir la réponse",
+    "pdf": "PDF bientôt disponible",
+    "askTitle": "Un exercice vous bloque ?",
+    "askText": "Envoyez-le-moi. Il sera peut-être sur l'une des premières fiches.",
+    "ask": "Envoyer un exercice",
+    "askMessage": "Bonjour {{tutor}} ! Voici un exercice que j'aimerais voir corrigé étape par étape : "
+  },
+  "models": {
+    "label": "Tournez le modèle"
+  },
+  "account": {
+    "mine": "Mon compte",
+    "desk": "Tableau de bord",
+    "hello": "Bonjour, {{name}}"
+  },
+  "auth": {
+    "login": "Se connecter",
+    "signup": "Créer un compte",
+    "logout": "Se déconnecter",
+    "loginTitle": "Bon retour",
+    "signupTitle": "Créez votre compte",
+    "loginText": "Connectez-vous pour demander un créneau ou voir vos séances.",
+    "signupText": "Demandez un créneau en ligne et retrouvez toutes vos séances au même endroit.",
+    "name": "Nom",
+    "email": "E-mail",
+    "phone": "Téléphone (WhatsApp)",
+    "password": "Mot de passe",
+    "wait": "Un instant…",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "noAccount": "Première visite ?",
+    "forgot": "Mot de passe oublié ?",
+    "forgotLink": "Demandez sur WhatsApp",
+    "forgotMessage": "Bonjour {{tutor}} ! Je n'arrive pas à me connecter à mon compte sur votre site. Pouvez-vous m'aider ?"
+  },
+  "booking": {
+    "requestTitle": "Demander une séance",
+    "requestText": "Les cours ont lieu {{hours}}, heure de {{city}}.",
+    "date": "Date",
+    "time": "Heure",
+    "duration": "Durée",
+    "minutes": "{{n}} minutes",
+    "send": "Envoyer la demande",
+    "sent": "Demande envoyée. La réponse apparaîtra ici.",
+    "listTitle": "Vos séances",
+    "empty": "Rien pour l’instant. Demandez une séance et elle apparaîtra ici.",
+    "withdraw": "Retirer",
+    "lesson": "Cours particulier",
+    "online": "Demander un créneau en ligne"
+  },
+  "status": {
+    "pending": "En attente de réponse",
+    "confirmed": "Confirmée",
+    "declined": "Refusée",
+    "cancelled": "Annulée"
+  },
+  "desk": {
+    "calendar": "Calendrier",
+    "requests": "Demandes",
+    "students": "Élèves",
+    "add": "Ajouter une séance",
+    "today": "Aujourd'hui",
+    "prevWeek": "Semaine précédente",
+    "nextWeek": "Semaine suivante",
+    "addAt": "Ajouter une séance, {{day}} {{time}}",
+    "requestTitle": "Demande du site",
+    "sessionTitle": "Séance",
+    "close": "Fermer",
+    "account": "Compte élève",
+    "noAccount": "Sans compte (via WhatsApp)",
+    "student": "Nom de l'élève",
+    "memo": "Note privée (visible par vous seule)",
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "changeTime": "Modifier",
+    "save": "Enregistrer",
+    "addToCalendar": "Ajouter au calendrier",
+    "cancelSession": "Annuler la séance",
+    "noRequests": "Aucune demande. Quand un élève demande un créneau sur le site, elle apparaît ici.",
+    "noStudents": "Aucun compte. Les élèves inscrits sur le site apparaîtront ici.",
+    "search": "Rechercher par nom, e-mail ou téléphone",
+    "noMatch": "Aucun élève ne correspond.",
+    "joined": "Inscription",
+    "sessions": "Séances",
+    "overview": "Vue d'ensemble",
+    "reviews": "Avis",
+    "next": "Prochaine séance",
+    "nothingNext": "Aucune séance prévue. Ajoutez-en une ou acceptez une demande.",
+    "open": "Ouvrir",
+    "waiting": "En attente de réponse",
+    "waitingRequests": "demandes de séance",
+    "waitingReviews": "nouveaux avis",
+    "weeksTitle": "Séances par semaine",
+    "thisWeek": "Cette semaine",
+    "hours": "Heures de cours",
+    "accounts": "Comptes élèves, au total",
+    "todayTitle": "Séances du jour",
+    "freeToday": "Rien de prévu aujourd'hui."
+  },
+  "errors": {
+    "required": "Ce champ est requis.",
+    "invalid": "Veuillez vérifier ce champ.",
+    "email_invalid": "Cette adresse e-mail semble incorrecte.",
+    "email_taken": "Cet e-mail a déjà un compte. Connectez-vous.",
+    "phone_invalid": "Entrez un numéro, par exemple +961 70 123 456.",
+    "password_short": "Utilisez au moins 8 caractères.",
+    "credentials": "E-mail ou mot de passe incorrect.",
+    "in_past": "Ce créneau est déjà passé.",
+    "slot_taken": "Il y a déjà une séance à cette heure. Choisissez-en une autre.",
+    "too_many_pending": "Vous avez déjà 5 demandes en attente. Attendez une réponse.",
+    "offline": "Le serveur ne répond pas. Réessayez dans une minute.",
+    "slow_down": "Trop de tentatives. Patientez une minute.",
+    "unknown": "Une erreur est survenue. Réessayez.",
+    "retry": "Réessayer",
+    "review_short": "Écrivez au moins une phrase.",
+    "reset_invalid": "Ce lien a expiré ou a déjà été utilisé."
+  },
+  "reviews": {
+    "title": "L'avis des élèves",
+    "none": "Pas encore d'avis. Si vous avez suivi des cours avec Teacher Mariam, le vôtre peut être le premier.",
+    "write": "Écrire un avis",
+    "outOf": "{{n}} sur 5",
+    "rating": "Votre note",
+    "name": "Nom affiché",
+    "detail": "Classe ou matière (facultatif)",
+    "detailPlaceholder": "Première, physique",
+    "text": "Avis",
+    "mine": "Votre avis",
+    "mineText": "Racontez aux autres élèves comment se passent les cours. Votre prénom suffit. Teacher Mariam le lit avant sa publication sur le site.",
+    "send": "Envoyer l'avis",
+    "update": "Modifier l'avis",
+    "state": {
+      "pending": "Merci. En attente de validation.",
+      "published": "Votre avis est sur le site.",
+      "hidden": "Votre avis n'est pas affiché sur le site."
+    },
+    "badge": {
+      "pending": "À valider",
+      "published": "Sur le site",
+      "hidden": "Masqué"
+    },
+    "publish": "Publier",
+    "hide": "Masquer",
+    "delete": "Supprimer",
+    "confirmDelete": "Supprimer définitivement cet avis ?",
+    "addTitle": "Ajouter un avis à la main",
+    "addText": "Pour un vrai message reçu, par exemple sur WhatsApp. Demandez l'accord de l'élève avant de le publier.",
+    "fromAccount": "écrit sur le site",
+    "byHand": "ajouté par vous",
+    "deskEmpty": "Pas encore d'avis. Les élèves peuvent en écrire un depuis leur compte ; il attend ici que vous le publiiez.",
+    "sample": "avis de test, absent du site en ligne"
+  },
+  "reset": {
+    "forgotTitle": "Mot de passe oublié ?",
+    "forgotText": "Écrivez à {{tutor}} sur WhatsApp. Vous recevrez un lien pour en choisir un nouveau. Il fonctionne pendant une heure.",
+    "back": "Retour à la connexion",
+    "title": "Choisissez un nouveau mot de passe",
+    "text": "Au moins 8 caractères. Vous serez déconnecté des autres appareils.",
+    "newPassword": "Nouveau mot de passe",
+    "save": "Enregistrer et se connecter",
+    "again": "Recevoir un nouveau lien",
+    "makeLink": "Lien de réinitialisation",
+    "copy": "Copier le lien",
+    "copied": "Copié. Envoyez-le uniquement à cet élève. Il fonctionne pendant une heure.",
+    "copyHint": "Copiez-le et envoyez-le uniquement à cet élève. Il fonctionne pendant une heure."
+  },
+  "whish": {
+    "button": "Payer avec Whish",
+    "when": "Payez une fois la séance et le prix convenus sur WhatsApp.",
+    "title": "Payer avec Whish",
+    "copied": "Le numéro est copié. Envoyez l'argent dans l'application Whish :",
+    "notCopied": "Envoyez l'argent dans l'application Whish à ce numéro :",
+    "copy": "Copier le numéro",
+    "done": "Copié",
+    "step1": "Ouvrez Whish et choisissez d'envoyer de l'argent.",
+    "step2": "Collez le numéro et indiquez le prix convenu.",
+    "step3": "Prévenez-moi sur WhatsApp une fois l'envoi fait.",
+    "open": "Ouvrir Whish",
+    "tell": "Prévenir Teacher Mariam",
+    "message": "Bonjour {{tutor}} ! Je viens d'envoyer le paiement de ma séance avec Whish."
+  }
+}

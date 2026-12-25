@@ -1,0 +1,643 @@
+{
+  "_readme": "Site content in English, French and Arabic. education: a list of { title }, with place and year if you like; an empty list hides it. contact.email: leave empty to hide it. After editing run: php artisan db:seed --class=ContentSeeder --force, then npm run sync-content in the frontend folder.",
+  "settings": {
+    "tutor_name": "Teacher Mariam",
+    "brand": {
+      "en": "Teacher Mariam",
+      "fr": "Teacher Mariam",
+      "ar": "أستاذة مريم"
+    },
+    "title": {
+      "en": "Math, Physics & Computer Science",
+      "fr": "Maths, physique et informatique",
+      "ar": "رياضيات وفيزياء وعلوم الحاسوب"
+    },
+    "headline": {
+      "en": "Math, physics and algorithms, clearly explained.",
+      "fr": "Maths, physique et algorithmes, clairement expliqués.",
+      "ar": "رياضيات وفيزياء وخوارزميات، بشرح واضح"
+    },
+    "tagline": {
+      "en": "Private lessons with Teacher Mariam for middle school, high school and university students who want to understand, not just memorize.",
+      "fr": "Cours particuliers avec Teacher Mariam, pour les élèves du collège, du lycée et de l'université qui veulent comprendre, pas seulement mémoriser.",
+      "ar": "دروس خصوصية مع الأستاذة مريم لطلاب المرحلة المتوسطة والثانوية والجامعة الذين يريدون أن يفهموا، لا أن يحفظوا فقط."
+    },
+    "intro": {
+      "en": "Hi, I'm Teacher Mariam. I help students turn confusing formulas into ideas that make sense, one clear step at a time. Lessons are calm, patient and built around how you learn.",
+      "fr": "Bonjour, je suis Teacher Mariam. J'aide les élèves à transformer des formules confuses en idées claires, une étape à la fois. Des cours calmes, patients et adaptés à votre façon d'apprendre.",
+      "ar": "مرحباً، أنا الأستاذة مريم. أساعد الطلاب على تحويل المعادلات المربكة إلى أفكار واضحة، خطوة بخطوة. دروس هادئة وصبورة ومبنية على طريقة تعلّمك."
+    },
+    "bio": {
+      "en": [
+        "I teach mathematics, physics and the basics of computer science, to students from middle school to university and to adults who want to start again. Many of them arrive saying they are \"just not a math person\". I have never believed that. Usually one missing idea is hiding behind all the others, and once we find it, the rest starts to move.",
+        "My lessons are calm and there are no silly questions. We draw first, calculate second, and you explain it back to me before we move on. What I enjoy most is the moment a student says \"oh, that's it?\" and a hard idea suddenly becomes simple."
+      ],
+      "fr": [
+        "J'enseigne les mathématiques, la physique et les bases de l'informatique, aux élèves du collège à l'université et aux adultes qui veulent reprendre. Beaucoup arrivent en disant qu'ils ne sont « pas faits pour les maths ». Je n'y ai jamais cru. Le plus souvent, une seule idée manquante se cache derrière toutes les autres, et dès qu'on la trouve, le reste avance.",
+        "Mes cours sont calmes et aucune question n'est bête. On dessine d'abord, on calcule ensuite, et vous me réexpliquez l'idée avant de passer à la suite. Ce que je préfère, c'est le moment où un élève dit « ah, c'est tout ? » et qu'une idée difficile devient soudain simple."
+      ],
+      "ar": [
+        "أدرّس الرياضيات والفيزياء وأساسيات علوم الحاسوب لطلاب المرحلة المتوسطة حتى الجامعة، وللبالغين الذين يريدون البدء من جديد. يصل كثيرون منهم وهم يقولون إن الرياضيات «ليست لهم». لم أقتنع بذلك يوماً. غالباً ما تختبئ فكرة واحدة ناقصة خلف كل الصعوبات، وعندما نجدها يصبح الباقي أسهل.",
+        "دروسي هادئة ولا يوجد فيها سؤال سخيف. نرسم أولاً، ثم نحسب، ثم تشرح لي الفكرة بنفسك قبل أن نكمل. أكثر ما أحبه هو اللحظة التي يقول فيها الطالب «هل هذا كل شيء؟»، عندما تصبح فكرة صعبة بسيطة فجأة."
+      ]
+    },
+    "education": [
+      {
+        "title": {
+          "en": "Diploma of Engineering in Software and Network Sciences",
+          "fr": "Diplôme d'ingénieur en sciences du logiciel et des réseaux",
+          "ar": "دبلوم في الهندسة، اختصاص علوم البرمجيات والشبكات"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "value": 8,
+        "suffix": "",
+        "label": {
+          "en": "Topics, from algebra to networks",
+          "fr": "Thèmes, de l'algèbre aux réseaux",
+          "ar": "مواضيع، من الجبر إلى الشبكات"
+        }
+      },
+      {
+        "value": 4,
+        "suffix": "",
+        "label": {
+          "en": "Levels, middle school to adult",
+          "fr": "Niveaux, du collège aux adultes",
+          "ar": "مستويات، من المتوسط إلى البالغين"
+        }
+      },
+      {
+        "value": 3,
+        "suffix": "",
+        "label": {
+          "en": "Languages: English, French, Arabic",
+          "fr": "Langues : anglais, français, arabe",
+          "ar": "لغات: العربية والفرنسية والإنكليزية"
+        }
+      }
+    ],
+    "philosophy": {
+      "en": "Making complex concepts simple, intuitive and enjoyable for every student.",
+      "fr": "Rendre les concepts complexes simples, intuitifs et agréables pour chaque élève.",
+      "ar": "جعل المفاهيم المعقدة بسيطة وبديهية وممتعة لكل طالب."
+    },
+    "approach": [
+      {
+        "icon": "eye",
+        "title": {
+          "en": "Visual learning",
+          "fr": "Apprentissage visuel",
+          "ar": "التعلّم البصري"
+        },
+        "text": {
+          "en": "Graphs, sketches and live simulations before symbols.",
+          "fr": "Des graphiques, des schémas et des simulations avant les symboles.",
+          "ar": "رسوم بيانية ومخططات ومحاكاة حيّة قبل الرموز."
+        }
+      },
+      {
+        "icon": "list-checks",
+        "title": {
+          "en": "Step-by-step solving",
+          "fr": "Résolution pas à pas",
+          "ar": "الحل خطوة بخطوة"
+        },
+        "text": {
+          "en": "Every problem broken into small steps you can repeat alone.",
+          "fr": "Chaque problème découpé en petites étapes que vous pouvez refaire seul.",
+          "ar": "كل مسألة مقسّمة إلى خطوات صغيرة يمكنك تكرارها بمفردك."
+        }
+      },
+      {
+        "icon": "globe",
+        "title": {
+          "en": "Real-world links",
+          "fr": "Liens avec le réel",
+          "ar": "ربط بالواقع"
+        },
+        "text": {
+          "en": "Physics in sports, networks in your phone, algorithms in your maps app. Ideas stick when you can point at them.",
+          "fr": "La physique dans le sport, les réseaux dans le téléphone, les algorithmes dans l'appli de cartes : on retient ce qu'on peut montrer du doigt.",
+          "ar": "الفيزياء في الرياضة، والشبكات في هاتفك، والخوارزميات في تطبيق الخرائط: تبقى الفكرة حين تراها أمامك."
+        }
+      }
+    ],
+    "levels": [
+      {
+        "slug": "middle",
+        "name": {
+          "en": "Middle school",
+          "fr": "Collège",
+          "ar": "المرحلة المتوسطة"
+        }
+      },
+      {
+        "slug": "high",
+        "name": {
+          "en": "High school",
+          "fr": "Lycée",
+          "ar": "المرحلة الثانوية"
+        }
+      },
+      {
+        "slug": "university",
+        "name": {
+          "en": "University",
+          "fr": "Université",
+          "ar": "الجامعة"
+        }
+      },
+      {
+        "slug": "adult",
+        "name": {
+          "en": "Adult learners",
+          "fr": "Adultes",
+          "ar": "البالغون"
+        }
+      }
+    ],
+    "formats": [
+      {
+        "slug": "online",
+        "icon": "monitor",
+        "name": {
+          "en": "Online",
+          "fr": "En ligne",
+          "ar": "عبر الإنترنت"
+        },
+        "text": {
+          "en": "Live on Zoom or Google Meet with a shared digital whiteboard. Notes sent after every lesson.",
+          "fr": "En direct sur Zoom ou Google Meet avec un tableau blanc numérique partagé. Notes envoyées après chaque cours.",
+          "ar": "مباشرة عبر Zoom أو Google Meet مع سبورة رقمية مشتركة. ملاحظات تُرسل بعد كل درس."
+        }
+      },
+      {
+        "slug": "in-person",
+        "icon": "map-pin",
+        "name": {
+          "en": "In person",
+          "fr": "En présentiel",
+          "ar": "حضورياً"
+        },
+        "text": {
+          "en": "At your home or in a quiet study space. We agree on the place together.",
+          "fr": "À votre domicile ou dans un espace calme. Nous choisissons le lieu ensemble.",
+          "ar": "في منزلك أو في مكان دراسة هادئ. نتفق على المكان معاً."
+        }
+      }
+    ],
+    "contact": {
+      "whatsapp": "9613903583",
+      "email": "",
+      "phone": "+961 3 903 583",
+      "timezone": "Asia/Beirut",
+      "city": {
+        "en": "Beirut",
+        "fr": "Beyrouth",
+        "ar": "بيروت"
+      },
+      "area": {
+        "en": "Lebanon",
+        "fr": "Liban",
+        "ar": "لبنان"
+      },
+      "hours": {
+        "en": "Mon–Sat, 3 pm – 9 pm (mornings possible on request)",
+        "fr": "Lun–Sam, 15 h – 21 h (matin possible sur demande)",
+        "ar": "الإثنين–السبت، ٣ – ٩ مساءً (الصباح ممكن عند الطلب)"
+      },
+      "whish": {
+        "number": "03903583",
+        "link": ""
+      }
+    },
+    "offer": {
+      "active": true,
+      "name": {
+        "en": "3 sessions per week",
+        "fr": "3 séances par semaine",
+        "ar": "٣ جلسات في الأسبوع"
+      },
+      "price": 150,
+      "currency": "USD"
+    },
+    "policies": {
+      "cancellation": {
+        "en": "Please give at least 24 hours' notice to cancel or reschedule. Late cancellations are charged in full.",
+        "fr": "Merci de prévenir au moins 24 heures à l'avance pour annuler ou reporter. Les annulations tardives sont facturées.",
+        "ar": "يرجى الإبلاغ قبل ٢٤ ساعة على الأقل للإلغاء أو تغيير الموعد. الإلغاء المتأخر يُحتسب كاملاً."
+      },
+      "payment_methods": {
+        "en": [
+          "Cash, face to face",
+          "Whish Money"
+        ],
+        "fr": [
+          "En espèces, sur place",
+          "Whish Money"
+        ],
+        "ar": [
+          "نقداً عند اللقاء",
+          "Whish Money"
+        ]
+      }
+    }
+  },
+  "subjects": [
+    {
+      "slug": "algebra-calculus",
+      "category": "math",
+      "icon": "sigma",
+      "name": {
+        "en": "Algebra & Calculus",
+        "fr": "Algèbre et analyse",
+        "ar": "الجبر والتفاضل والتكامل"
+      },
+      "description": {
+        "en": "From equations and functions to limits, derivatives and integrals.",
+        "fr": "Des équations et fonctions aux limites, dérivées et intégrales.",
+        "ar": "من المعادلات والدوال إلى النهايات والمشتقات والتكاملات."
+      },
+      "topics": {
+        "en": [
+          "Equations",
+          "Functions",
+          "Limits",
+          "Derivatives",
+          "Integrals"
+        ],
+        "fr": [
+          "Équations",
+          "Fonctions",
+          "Limites",
+          "Dérivées",
+          "Intégrales"
+        ],
+        "ar": [
+          "المعادلات",
+          "الدوال",
+          "النهايات",
+          "المشتقات",
+          "التكاملات"
+        ]
+      }
+    },
+    {
+      "slug": "geometry-trigonometry",
+      "category": "math",
+      "icon": "triangle",
+      "name": {
+        "en": "Geometry & Trigonometry",
+        "fr": "Géométrie et trigonométrie",
+        "ar": "الهندسة وحساب المثلثات"
+      },
+      "description": {
+        "en": "Shapes, vectors, the unit circle and the identities that tie them together.",
+        "fr": "Figures, vecteurs, cercle trigonométrique et les identités qui les relient.",
+        "ar": "الأشكال والمتجهات ودائرة الوحدة والمتطابقات التي تربطها."
+      },
+      "topics": {
+        "en": [
+          "Vectors",
+          "Unit circle",
+          "Identities",
+          "Transformations"
+        ],
+        "fr": [
+          "Vecteurs",
+          "Cercle trigonométrique",
+          "Identités",
+          "Transformations"
+        ],
+        "ar": [
+          "المتجهات",
+          "دائرة الوحدة",
+          "المتطابقات",
+          "التحويلات"
+        ]
+      }
+    },
+    {
+      "slug": "statistics-probability",
+      "category": "math",
+      "icon": "chart-column",
+      "name": {
+        "en": "Statistics & Probability",
+        "fr": "Statistiques et probabilités",
+        "ar": "الإحصاء والاحتمالات"
+      },
+      "description": {
+        "en": "Data, chance and distributions, explained with real examples.",
+        "fr": "Données, hasard et lois de probabilité, expliqués avec des exemples réels.",
+        "ar": "البيانات والصدفة والتوزيعات، مشروحة بأمثلة واقعية."
+      },
+      "topics": {
+        "en": [
+          "Counting",
+          "Probability",
+          "Distributions",
+          "Data analysis"
+        ],
+        "fr": [
+          "Dénombrement",
+          "Probabilités",
+          "Lois",
+          "Analyse de données"
+        ],
+        "ar": [
+          "العدّ",
+          "الاحتمالات",
+          "التوزيعات",
+          "تحليل البيانات"
+        ]
+      }
+    },
+    {
+      "slug": "classical-mechanics",
+      "category": "physics",
+      "icon": "rocket",
+      "name": {
+        "en": "Classical Mechanics",
+        "fr": "Mécanique classique",
+        "ar": "الميكانيكا الكلاسيكية"
+      },
+      "description": {
+        "en": "Motion, forces, energy and momentum: the physics you can see.",
+        "fr": "Mouvement, forces, énergie et quantité de mouvement : la physique visible.",
+        "ar": "الحركة والقوى والطاقة وكمية الحركة: الفيزياء التي تراها."
+      },
+      "topics": {
+        "en": [
+          "Kinematics",
+          "Newton's laws",
+          "Energy",
+          "Momentum",
+          "Oscillations"
+        ],
+        "fr": [
+          "Cinématique",
+          "Lois de Newton",
+          "Énergie",
+          "Quantité de mouvement",
+          "Oscillations"
+        ],
+        "ar": [
+          "علم الحركة",
+          "قوانين نيوتن",
+          "الطاقة",
+          "كمية الحركة",
+          "الاهتزازات"
+        ]
+      }
+    },
+    {
+      "slug": "electromagnetism",
+      "category": "physics",
+      "icon": "zap",
+      "name": {
+        "en": "Electromagnetism",
+        "fr": "Électromagnétisme",
+        "ar": "الكهرومغناطيسية"
+      },
+      "description": {
+        "en": "Charges, circuits, fields and induction, built up from intuition.",
+        "fr": "Charges, circuits, champs et induction, construits à partir de l'intuition.",
+        "ar": "الشحنات والدارات والمجالات والحث، انطلاقاً من الحدس."
+      },
+      "topics": {
+        "en": [
+          "Electric fields",
+          "Circuits",
+          "Magnetism",
+          "Induction"
+        ],
+        "fr": [
+          "Champ électrique",
+          "Circuits",
+          "Magnétisme",
+          "Induction"
+        ],
+        "ar": [
+          "المجال الكهربائي",
+          "الدارات",
+          "المغناطيسية",
+          "الحث"
+        ]
+      }
+    },
+    {
+      "slug": "thermodynamics",
+      "category": "physics",
+      "icon": "thermometer",
+      "name": {
+        "en": "Thermodynamics",
+        "fr": "Thermodynamique",
+        "ar": "الديناميكا الحرارية"
+      },
+      "description": {
+        "en": "Heat, temperature, gases and engines, without the fog.",
+        "fr": "Chaleur, température, gaz et moteurs, sans brouillard.",
+        "ar": "الحرارة ودرجة الحرارة والغازات والمحركات، بوضوح تام."
+      },
+      "topics": {
+        "en": [
+          "Heat transfer",
+          "Ideal gases",
+          "Laws of thermodynamics",
+          "Engines"
+        ],
+        "fr": [
+          "Transferts thermiques",
+          "Gaz parfaits",
+          "Principes de la thermodynamique",
+          "Moteurs"
+        ],
+        "ar": [
+          "انتقال الحرارة",
+          "الغازات المثالية",
+          "قوانين الديناميكا الحرارية",
+          "المحركات"
+        ]
+      }
+    },
+    {
+      "slug": "network-basics",
+      "category": "cs",
+      "icon": "network",
+      "name": {
+        "en": "Network Basics",
+        "fr": "Bases des réseaux",
+        "ar": "أساسيات الشبكات"
+      },
+      "description": {
+        "en": "What really happens between typing an address and seeing the page.",
+        "fr": "Ce qui se passe vraiment entre l'adresse que l'on tape et la page qui s'affiche.",
+        "ar": "ما الذي يحدث فعلاً بين كتابة العنوان وظهور الصفحة."
+      },
+      "topics": {
+        "en": [
+          "IP addresses",
+          "Network layers",
+          "Routing",
+          "DNS & the web",
+          "Wi-Fi & LAN"
+        ],
+        "fr": [
+          "Adresses IP",
+          "Couches réseau",
+          "Routage",
+          "DNS et le web",
+          "Wi-Fi et réseau local"
+        ],
+        "ar": [
+          "عناوين IP",
+          "طبقات الشبكة",
+          "التوجيه",
+          "DNS والويب",
+          "الواي فاي والشبكة المحلية"
+        ]
+      }
+    },
+    {
+      "slug": "algorithms",
+      "category": "cs",
+      "icon": "binary",
+      "name": {
+        "en": "Algorithms",
+        "fr": "Algorithmique",
+        "ar": "الخوارزميات"
+      },
+      "description": {
+        "en": "Think in steps, compare methods and know why one is faster.",
+        "fr": "Penser par étapes, comparer les méthodes et savoir pourquoi l'une est plus rapide.",
+        "ar": "التفكير بخطوات، ومقارنة الطرق، ومعرفة لماذا إحداها أسرع."
+      },
+      "topics": {
+        "en": [
+          "Flowcharts & pseudocode",
+          "Searching",
+          "Sorting",
+          "Recursion",
+          "Big-O"
+        ],
+        "fr": [
+          "Organigrammes et pseudo-code",
+          "Recherche",
+          "Tri",
+          "Récursivité",
+          "Complexité"
+        ],
+        "ar": [
+          "المخططات والشيفرة الوهمية",
+          "البحث",
+          "الترتيب",
+          "التعاود",
+          "التعقيد Big-O"
+        ]
+      }
+    }
+  ],
+  "pricing": [
+    {
+      "slug": "hourly",
+      "name": {
+        "en": "One hour",
+        "fr": "Une heure",
+        "ar": "ساعة واحدة"
+      },
+      "price": 15,
+      "currency": "USD",
+      "sessions": 1,
+      "duration_minutes": 60,
+      "highlighted": true,
+      "features": {
+        "en": [
+          "Any subject, any level",
+          "Online or in person",
+          "Notes after the lesson"
+        ],
+        "fr": [
+          "Toutes les matières, tous les niveaux",
+          "En ligne ou en présentiel",
+          "Notes après le cours"
+        ],
+        "ar": [
+          "كل المواد وكل المستويات",
+          "عبر الإنترنت أو حضورياً",
+          "ملاحظات بعد الدرس"
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "where",
+      "question": {
+        "en": "Where do sessions take place?",
+        "fr": "Où se déroulent les séances ?",
+        "ar": "أين تُقام الجلسات؟"
+      },
+      "answer": {
+        "en": "Online over Zoom or Google Meet, or in person at your home or in a quiet study space. You choose.",
+        "fr": "En ligne via Zoom ou Google Meet, ou en présentiel chez vous ou dans un espace calme. C'est vous qui choisissez.",
+        "ar": "عبر الإنترنت باستخدام Zoom أو Google Meet، أو حضورياً في منزلك أو في مكان دراسة هادئ. الخيار لك."
+      }
+    },
+    {
+      "slug": "materials",
+      "question": {
+        "en": "What do I need to bring?",
+        "fr": "Que dois-je apporter ?",
+        "ar": "ماذا أحتاج أن أحضر؟"
+      },
+      "answer": {
+        "en": "Your textbook or class notes, any homework you're stuck on, a notebook and a calculator. For online lessons, a laptop or tablet works best.",
+        "fr": "Votre manuel ou vos notes de cours, les devoirs qui vous bloquent, un cahier et une calculatrice. Pour les cours en ligne, un ordinateur ou une tablette est idéal.",
+        "ar": "كتابك أو ملاحظات الصف، أي واجبات تجد صعوبة فيها، دفتر وآلة حاسبة. للدروس عبر الإنترنت، يُفضّل حاسوب أو جهاز لوحي."
+      }
+    },
+    {
+      "slug": "online",
+      "question": {
+        "en": "How do online sessions work?",
+        "fr": "Comment fonctionnent les cours en ligne ?",
+        "ar": "كيف تعمل الجلسات عبر الإنترنت؟"
+      },
+      "answer": {
+        "en": "We meet on a video call and write together on a shared digital whiteboard. You get the board as a PDF afterwards, so nothing is lost.",
+        "fr": "On se retrouve en visio et on écrit ensemble sur un tableau blanc numérique partagé. Vous recevez le tableau en PDF ensuite, rien n'est perdu.",
+        "ar": "نلتقي عبر مكالمة فيديو ونكتب معاً على سبورة رقمية مشتركة. تحصل على السبورة كملف PDF بعد الدرس، فلا يضيع شيء."
+      }
+    },
+    {
+      "slug": "levels",
+      "question": {
+        "en": "Which curricula do you cover?",
+        "fr": "Quels programmes couvrez-vous ?",
+        "ar": "ما المناهج التي تدرّسينها؟"
+      },
+      "answer": {
+        "en": "Lessons follow the book and program your school or university uses. Tell me which one when you book, so I can prepare.",
+        "fr": "Les cours suivent le livre et le programme de votre école ou université. Indiquez-les lors de la réservation pour que je puisse préparer la séance.",
+        "ar": "تتبع الدروس كتاب ومنهج مدرستك أو جامعتك. أخبرني بهما عند الحجز لأحضّر الدرس."
+      }
+    },
+    {
+      "slug": "book",
+      "question": {
+        "en": "How do I book?",
+        "fr": "Comment réserver ?",
+        "ar": "كيف أحجز؟"
+      },
+      "answer": {
+        "en": "Create an account and request a time on the website, or send a message on WhatsApp with the subject and level. You will get an answer, usually the same day.",
+        "fr": "Créez un compte et demandez un créneau sur le site, ou envoyez un message sur WhatsApp avec la matière et le niveau. Vous aurez une réponse, généralement le jour même.",
+        "ar": "أنشئ حساباً واطلب موعداً عبر الموقع، أو أرسل رسالة على واتساب مع المادة والمستوى. ستحصل على الرد عادةً في اليوم نفسه."
+      }
+    }
+  ],
+  "reviews": []
+}
