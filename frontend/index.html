@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f6f2" />
-    <title>Teacher Mariam · Math, Physics & Computer Science</title>
-    <meta name="description" content="Private tutoring in math, physics, network basics and algorithms, online and in person, in English, French and Arabic." />
+    <title>أستاذة مريم · رياضيات وفيزياء وعلوم الحاسوب</title>
+    <meta name="description" content="دروس خصوصية في الرياضيات والفيزياء وأساسيات الشبكات والخوارزميات، عبر الإنترنت وحضورياً، بالعربية والفرنسية والإنجليزية." />
     <script>
       // Apply saved theme and language before first paint (avoids a flash).
       (function () {
@@ -15,7 +15,7 @@
           var dark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
           if (dark) document.documentElement.classList.add('dark')
           var q = new URLSearchParams(location.search).get('lang')
-          var l = q || localStorage.getItem('lang')
+          var l = q || localStorage.getItem('site-lang')
           if (l === 'en' || l === 'fr' || l === 'ar') {
             document.documentElement.lang = l
             document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'

@@ -3,9 +3,10 @@ import { initReactI18next } from 'react-i18next'
 import en from './locales/en.json'
 import fr from './locales/fr.json'
 import ar from './locales/ar.json'
-import { LANGS, isLang, type Lang } from '../lib/langs'
+import { DEFAULT_LANG, LANGS, isLang, type Lang } from '../lib/langs'
 
-const STORAGE_KEY = 'lang'
+// Not 'lang': that older key also held languages guessed from the browser. Keep in step with index.html.
+const STORAGE_KEY = 'site-lang'
 
 function initialLang(): Lang {
   // A shareable ?lang=ar|fr|en link wins over the saved choice
@@ -17,13 +18,12 @@ function initialLang(): Lang {
   } catch {
     /* storage blocked */
   }
-  const nav = typeof navigator !== 'undefined' ? navigator.language.slice(0, 2) : 'en'
-  return isLang(nav) ? nav : 'en'
+  return DEFAULT_LANG
 }
 
 /** Sets <html lang/dir> and remembers the choice. */
 export function applyLang(lang: string) {
-  const code: Lang = isLang(lang) ? lang : 'en'
+  const code: Lang = isLang(lang) ? lang : DEFAULT_LANG
   const meta = LANGS.find((l) => l.code === code)!
   document.documentElement.lang = code
   document.documentElement.dir = meta.dir
