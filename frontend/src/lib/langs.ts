@@ -1,5 +1,8 @@
 export type Lang = 'en' | 'fr' | 'ar'
 
+/** What a first-time visitor sees, whatever their browser's language. Keep in step with index.html. */
+export const DEFAULT_LANG: Lang = 'ar'
+
 export const LANGS: { code: Lang; short: string; name: string; dir: 'ltr' | 'rtl'; locale: string }[] = [
   { code: 'en', short: 'EN', name: 'English', dir: 'ltr', locale: 'en-US' },
   { code: 'fr', short: 'FR', name: 'Français', dir: 'ltr', locale: 'fr-FR' },
